@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- AI Body Blueprint — robot mark on a dark navy tile -->
+  <rect x="0.5" y="0.5" width="31" height="31" rx="7" fill="#0f3460"/>
+  <rect x="14.5" y="6.5" width="3" height="6" rx="1.5" fill="#00f2c3"/>
+  <circle cx="16" cy="5.5" r="2.2" fill="#0099ff"/>
+  <rect x="5" y="12" width="22" height="16" rx="6" fill="#00f2c3"/>
+  <circle cx="12" cy="20" r="2.8" fill="#0a0f1a"/>
+  <circle cx="20" cy="20" r="2.8" fill="#0a0f1a"/>
+</svg>
